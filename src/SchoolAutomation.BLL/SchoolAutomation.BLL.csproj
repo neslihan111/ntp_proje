@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SchoolAutomation.BLL</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Cryptography.KeyDerivation" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SchoolAutomation.DAL\SchoolAutomation.DAL.csproj" />
+    <ProjectReference Include="..\SchoolAutomation.Entities\SchoolAutomation.Entities.csproj" />
+    <ProjectReference Include="..\SchoolAutomation.Common\SchoolAutomation.Common.csproj" />
+    <ProjectReference Include="..\SchoolAutomation.AI\SchoolAutomation.AI.csproj" />
+  </ItemGroup>
+
+</Project>

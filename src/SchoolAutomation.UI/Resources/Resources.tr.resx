@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  
+  <!-- Application -->
+  <data name="AppTitle" xml:space="preserve">
+    <value>Özel Okul Otomasyonu</value>
+  </data>
+  
+  <!-- Menu Items -->
+  <data name="MenuDashboard" xml:space="preserve">
+    <value>Kontrol Paneli</value>
+  </data>
+  <data name="MenuStudents" xml:space="preserve">
+    <value>Öğrenciler</value>
+  </data>
+  <data name="MenuTeachers" xml:space="preserve">
+    <value>Öğretmenler</value>
+  </data>
+  <data name="MenuClasses" xml:space="preserve">
+    <value>Sınıflar</value>
+  </data>
+  <data name="MenuCourses" xml:space="preserve">
+    <value>Dersler</value>
+  </data>
+  <data name="MenuAttendance" xml:space="preserve">
+    <value>Devamsızlık</value>
+  </data>
+  <data name="MenuGrades" xml:space="preserve">
+    <value>Notlar</value>
+  </data>
+  <data name="MenuExams" xml:space="preserve">
+    <value>Sınavlar</value>
+  </data>
+  <data name="MenuFees" xml:space="preserve">
+    <value>Ödemeler</value>
+  </data>
+  <data name="MenuReports" xml:space="preserve">
+    <value>Raporlar</value>
+  </data>
+  <data name="MenuSettings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  
+  <!-- Common Actions -->
+  <data name="ActionNew" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="ActionEdit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="ActionSave" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="ActionCancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="ActionRefresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="ActionExport" xml:space="preserve">
+    <value>Dışa Aktar</value>
+  </data>
+  <data name="ActionSearch" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="ActionFilter" xml:space="preserve">
+    <value>Filtrele</value>
+  </data>
+  <data name="ActionClear" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="ActionClose" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="ActionPrint" xml:space="preserve">
+    <value>Yazdır</value>
+  </data>
+  
+  <!-- Dialogs -->
+  <data name="DialogConfirmDelete" xml:space="preserve">
+    <value>Silme işlemi geri alınamaz. Devam edilsin mi?</value>
+  </data>
+  <data name="DialogConfirmExit" xml:space="preserve">
+    <value>Kaydetmeden çıkmak istiyor musunuz?</value>
+  </data>
+  <data name="DialogSuccess" xml:space="preserve">
+    <value>İşlem başarıyla tamamlandı.</value>
+  </data>
+  <data name="DialogError" xml:space="preserve">
+    <value>Bir hata oluştu.</value>
+  </data>
+  <data name="DialogWarning" xml:space="preserve">
+    <value>Uyarı</value>
+  </data>
+  <data name="DialogInfo" xml:space="preserve">
+    <value>Bilgi</value>
+  </data>
+  
+  <!-- Validation -->
+  <data name="ValidationRequired" xml:space="preserve">
+    <value>Bu alan zorunludur.</value>
+  </data>
+  <data name="ValidationInvalidEmail" xml:space="preserve">
+    <value>Geçerli bir e-posta adresi giriniz.</value>
+  </data>
+  <data name="ValidationInvalidPhone" xml:space="preserve">
+    <value>Geçerli bir telefon numarası giriniz.</value>
+  </data>
+  <data name="ValidationInvalidTcNo" xml:space="preserve">
+    <value>Geçerli bir TC Kimlik Numarası giriniz.</value>
+  </data>
+  <data name="ValidationFillRequired" xml:space="preserve">
+    <value>Zorunlu alanları doldurunuz.</value>
+  </data>
+  
+  <!-- Student Module -->
+  <data name="StudentTitle" xml:space="preserve">
+    <value>Öğrenci</value>
+  </data>
+  <data name="StudentList" xml:space="preserve">
+    <value>Öğrenci Listesi</value>
+  </data>
+  <data name="StudentNew" xml:space="preserve">
+    <value>Yeni Öğrenci</value>
+  </data>
+  <data name="StudentEdit" xml:space="preserve">
+    <value>Öğrenci Düzenle</value>
+  </data>
+  <data name="StudentDetail" xml:space="preserve">
+    <value>Öğrenci Detayı</value>
+  </data>
+  <data name="StudentTcNo" xml:space="preserve">
+    <value>TC Kimlik No</value>
+  </data>
+  <data name="StudentNumber" xml:space="preserve">
+    <value>Öğrenci No</value>
+  </data>
+  <data name="StudentName" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="StudentSurname" xml:space="preserve">
+    <value>Soyad</value>
+  </data>
+  <data name="StudentFullName" xml:space="preserve">
+    <value>Ad Soyad</value>
+  </data>
+  <data name="StudentBirthDate" xml:space="preserve">
+    <value>Doğum Tarihi</value>
+  </data>
+  <data name="StudentGender" xml:space="preserve">
+    <value>Cinsiyet</value>
+  </data>
+  <data name="StudentPhone" xml:space="preserve">
+    <value>Telefon</value>
+  </data>
+  <data name="StudentEmail" xml:space="preserve">
+    <value>E-posta</value>
+  </data>
+  <data name="StudentAddress" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="StudentClass" xml:space="preserve">
+    <value>Sınıf</value>
+  </data>
+  <data name="StudentStatus" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="StudentEnrollmentDate" xml:space="preserve">
+    <value>Kayıt Tarihi</value>
+  </data>
+  <data name="StudentPhoto" xml:space="preserve">
+    <value>Fotoğraf</value>
+  </data>
+  <data name="StudentNotes" xml:space="preserve">
+    <value>Notlar</value>
+  </data>
+  
+  <!-- Status Values -->
+  <data name="StatusActive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="StatusInactive" xml:space="preserve">
+    <value>Pasif</value>
+  </data>
+  <data name="StatusGraduated" xml:space="preserve">
+    <value>Mezun</value>
+  </data>
+  <data name="StatusTransferred" xml:space="preserve">
+    <value>Nakil</value>
+  </data>
+  
+  <!-- Gender Values -->
+  <data name="GenderMale" xml:space="preserve">
+    <value>Erkek</value>
+  </data>
+  <data name="GenderFemale" xml:space="preserve">
+    <value>Kız</value>
+  </data>
+  
+  <!-- Dashboard -->
+  <data name="DashboardTitle" xml:space="preserve">
+    <value>Kontrol Paneli</value>
+  </data>
+  <data name="DashboardTotalStudents" xml:space="preserve">
+    <value>Toplam Öğrenci</value>
+  </data>
+  <data name="DashboardTodayAbsence" xml:space="preserve">
+    <value>Bugünkü Devamsızlık</value>
+  </data>
+  <data name="DashboardUnpaidFees" xml:space="preserve">
+    <value>Ödenmemiş Borç</value>
+  </data>
+  <data name="DashboardThisWeekExams" xml:space="preserve">
+    <value>Bu Hafta Sınav</value>
+  </data>
+  <data name="DashboardQuickActions" xml:space="preserve">
+    <value>Hızlı İşlemler</value>
+  </data>
+  <data name="DashboardNewStudent" xml:space="preserve">
+    <value>Yeni Öğrenci</value>
+  </data>
+  <data name="DashboardTakeAttendance" xml:space="preserve">
+    <value>Yoklama Al</value>
+  </data>
+  <data name="DashboardReceivePayment" xml:space="preserve">
+    <value>Ödeme Al</value>
+  </data>
+  <data name="DashboardAddExam" xml:space="preserve">
+    <value>Sınav Ekle</value>
+  </data>
+  <data name="DashboardTodayAbsent" xml:space="preserve">
+    <value>Bugün Devamsız Olanlar</value>
+  </data>
+  <data name="DashboardUpcomingPayments" xml:space="preserve">
+    <value>Yaklaşan Ödemeler</value>
+  </data>
+  <data name="DashboardUpcomingExams" xml:space="preserve">
+    <value>Bu Hafta Sınavları</value>
+  </data>
+  
+  <!-- Attendance -->
+  <data name="AttendanceTitle" xml:space="preserve">
+    <value>Devamsızlık</value>
+  </data>
+  <data name="AttendancePresent" xml:space="preserve">
+    <value>Var</value>
+  </data>
+  <data name="AttendanceAbsent" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="AttendanceExcused" xml:space="preserve">
+    <value>İzinli</value>
+  </data>
+  <data name="AttendanceDate" xml:space="preserve">
+    <value>Tarih</value>
+  </data>
+  <data name="AttendanceNote" xml:space="preserve">
+    <value>Not</value>
+  </data>
+  
+  <!-- Fees -->
+  <data name="FeeTitle" xml:space="preserve">
+    <value>Tahakkuk</value>
+  </data>
+  <data name="FeeAmount" xml:space="preserve">
+    <value>Tutar</value>
+  </data>
+  <data name="FeeDueDate" xml:space="preserve">
+    <value>Son Ödeme Tarihi</value>
+  </data>
+  <data name="FeeStatus" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="FeePaid" xml:space="preserve">
+    <value>Ödendi</value>
+  </data>
+  <data name="FeePending" xml:space="preserve">
+    <value>Beklemede</value>
+  </data>
+  <data name="FeeOverdue" xml:space="preserve">
+    <value>Gecikmiş</value>
+  </data>
+  <data name="FeePartiallyPaid" xml:space="preserve">
+    <value>Kısmi Ödendi</value>
+  </data>
+  
+  <!-- Payment -->
+  <data name="PaymentTitle" xml:space="preserve">
+    <value>Ödeme</value>
+  </data>
+  <data name="PaymentAmount" xml:space="preserve">
+    <value>Ödeme Tutarı</value>
+  </data>
+  <data name="PaymentDate" xml:space="preserve">
+    <value>Ödeme Tarihi</value>
+  </data>
+  <data name="PaymentType" xml:space="preserve">
+    <value>Ödeme Türü</value>
+  </data>
+  <data name="PaymentCash" xml:space="preserve">
+    <value>Nakit</value>
+  </data>
+  <data name="PaymentCreditCard" xml:space="preserve">
+    <value>Kredi Kartı</value>
+  </data>
+  <data name="PaymentTransfer" xml:space="preserve">
+    <value>Havale/EFT</value>
+  </data>
+  
+  <!-- Login -->
+  <data name="LoginTitle" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="LoginUsername" xml:space="preserve">
+    <value>Kullanıcı Adı</value>
+  </data>
+  <data name="LoginPassword" xml:space="preserve">
+    <value>Şifre</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>Giriş Yap</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Kullanıcı adı veya şifre hatalı.</value>
+  </data>
+  
+  <!-- Tabs -->
+  <data name="TabGeneral" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="TabContact" xml:space="preserve">
+    <value>İletişim</value>
+  </data>
+  <data name="TabParents" xml:space="preserve">
+    <value>Veli</value>
+  </data>
+  <data name="TabAttendance" xml:space="preserve">
+    <value>Devamsızlık</value>
+  </data>
+  <data name="TabGrades" xml:space="preserve">
+    <value>Notlar</value>
+  </data>
+  <data name="TabFees" xml:space="preserve">
+    <value>Ödemeler</value>
+  </data>
+  <data name="TabDocuments" xml:space="preserve">
+    <value>Belgeler</value>
+  </data>
+  
+  <!-- Grid Columns -->
+  <data name="ColumnAbsenceCount" xml:space="preserve">
+    <value>Devamsızlık</value>
+  </data>
+  <data name="ColumnDebt" xml:space="preserve">
+    <value>Borç</value>
+  </data>
+  <data name="ColumnAverage" xml:space="preserve">
+    <value>Ortalama</value>
+  </data>
+  
+  <!-- AI Parent Message -->
+  <data name="AiTabParentMessage" xml:space="preserve">
+    <value>Veli Mesajı</value>
+  </data>
+  <data name="AiGenerateDraft" xml:space="preserve">
+    <value>AI Taslak Oluştur</value>
+  </data>
+  <data name="AiMessageSubject" xml:space="preserve">
+    <value>Konu</value>
+  </data>
+  <data name="AiMessageBody" xml:space="preserve">
+    <value>Mesaj İçeriği</value>
+  </data>
+  <data name="AiGenerating" xml:space="preserve">
+    <value>Taslak oluşturuluyor...</value>
+  </data>
+  <data name="AiCopyToClipboard" xml:space="preserve">
+    <value>Panoya Kopyala</value>
+  </data>
+  <data name="AiCopySuccess" xml:space="preserve">
+    <value>Mesaj panoya kopyalandı.</value>
+  </data>
+  <data name="AiGenerateSuccess" xml:space="preserve">
+    <value>Taslak başarıyla oluşturuldu.</value>
+  </data>
+  <data name="AiGenerateError" xml:space="preserve">
+    <value>Taslak oluşturulurken hata oluştu.</value>
+  </data>
+  <data name="AiApiKeyMissing" xml:space="preserve">
+    <value>AI API anahtarı yapılandırılmamış.</value>
+  </data>
+  <data name="TabRiskAnalysis" xml:space="preserve">
+    <value>Risk Analizi</value>
+  </data>
+  <data name="RiskScore" xml:space="preserve">
+    <value>Risk Puanı</value>
+  </data>
+  <data name="RiskReasons" xml:space="preserve">
+    <value>Risk Nedenleri</value>
+  </data>
+  <data name="GradeTrend" xml:space="preserve">
+    <value>Not Trendi</value>
+  </data>
+
+</root>

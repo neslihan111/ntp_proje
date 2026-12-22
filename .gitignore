@@ -1,0 +1,20 @@
+# Derleme çıktıları
+bin/
+obj/
+.vs/
+publish/
+installer/
+*.user
+*.suo
+*.lnk
+
+# Gizli ayarlar: API anahtarı burada durur, GitHub'a yüklenmez
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# Yerel yedekler
+_eski_nuget_yedek/
+_yedek_ai_oncesi/
+*.bak
+sonuc.txt
